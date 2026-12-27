@@ -1,21 +1,23 @@
 # FOIA Filings
 
-My real FOIA filings — dogfooding the [FOIA Starter Pack](https://gumroad.com/l/pguua).
+**[繁體中文](README.md) | [English](README.en.md)**
 
-## The three filings
+我真實提交的 FOIA 申請，亦即親身試用自家的 [FOIA Starter Pack](https://gumroad.com/l/pguua)。
 
-| # | File | Agency | Where |
+## 三份申請
+
+| # | 檔案 | 機構 | 提交途徑 |
 |---|------|--------|-------|
-| 1 | `filings/01-aaro-nimitz-OSDJS.txt` | OSW/JS (AARO records) | https://www.esd.whs.mil/FOID/Submit-Request (web form, no account needed) |
-| 2 | `filings/02-fbi-uap-2020-present.txt` | FBI | https://efoia.fbi.gov (account required) |
-| 3 | `filings/03-dia-uap-assessments.txt` | DIA | Email to foia1@dodiis.mil |
+| 1 | `filings/01-aaro-nimitz-OSDJS.txt` | OSW/JS（AARO 紀錄） | https://www.esd.whs.mil/FOID/Submit-Request （網上表格，無須帳戶） |
+| 2 | `filings/02-fbi-uap-2020-present.txt` | FBI | https://efoia.fbi.gov （須有帳戶） |
+| 3 | `filings/03-dia-uap-assessments.txt` | DIA | 電郵至 foia1@dodiis.mil |
 
-Fill in the `[BRACKETED]` fields, read each letter once, then submit. Fee waivers grounded in realufo.org.
+填妥 `[BRACKETED]` 欄位，每封信通讀一次，然後提交。費用豁免（fee waiver）理據以 realufo.org 為本。
 
-## Privacy note
+## 私隱說明
 
-These are the unfilled templates. Personal details (name, address) are never committed here — fill them in locally at submit time.
+此處均為未填寫的範本。個人資料（姓名、地址）絕不 commit 至此 repo，請於提交時在本機填寫。
 
-## Live site
+## 網站
 
-Published archive: https://strangedocs.com
+已發佈的 archive：https://strangedocs.com
